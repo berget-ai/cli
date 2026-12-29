@@ -58,7 +58,7 @@ jobs:
               (github.event.issue.pull_request && format('refs/pull/{0}/merge', github.event.issue.number)) ||
               github.sha
             }}
-      - uses: berget-ai/ai-review-action@1400f87fac1db96181eea507e7d86997d6c02ba1 # v1.3 (@berget trigger)
+      - uses: berget-ai/ai-review-action@981bfb212c657adaf1b7f2b04f88d71c957e3a97 # main: DeepSeek default (@berget trigger)
         with:
           api_key: \${{ secrets.BERGET_API_KEY }}
           use_dora: 'false'
